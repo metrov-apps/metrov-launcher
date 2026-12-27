@@ -380,7 +380,9 @@
         "screenshots/dawn/premium.webp"
       ],
       "status": "live",
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "versionCode": 15,
+      "version": "0.4.3"
     },
     {
       "id": "fimie",
